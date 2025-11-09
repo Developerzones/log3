@@ -1,0 +1,15 @@
+import numpy as np 
+X=np.array([ [1,1], 
+[1,-1], 
+[-1,1], 
+[-1,-1]]) 
+Y=np.array([1,-1,-1,-1]) 
+weights=np.zeros(X.shape[1]) 
+learning_rate=1.0 
+print("Initial weights:",weights) 
+for i in range(len(X)): 
+x=X[i] 
+y=Y[i] 
+weights +=learning_rate*x*y 
+print(f"After sample{i+1}, updates weights:{weights}") 
+print("\nFinal learned weights:",weights)
